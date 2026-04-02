@@ -1,0 +1,12 @@
+D:\TTTN\Backend\SmartSeafood.DAL\bin\Debug\net9.0\SmartSeafood.DAL.deps.json
+D:\TTTN\Backend\SmartSeafood.DAL\bin\Debug\net9.0\SmartSeafood.DAL.dll
+D:\TTTN\Backend\SmartSeafood.DAL\bin\Debug\net9.0\SmartSeafood.DAL.pdb
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.AssemblyInfoInputs.cache
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.AssemblyInfo.cs
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.csproj.CoreCompileInputs.cache
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.dll
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\refint\SmartSeafood.DAL.dll
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.pdb
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\ref\SmartSeafood.DAL.dll
+D:\TTTN\Backend\SmartSeafood.DAL\obj\Debug\net9.0\SmartSeafood.DAL.csproj.AssemblyReference.cache

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartSeafood Backend Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-shell">
+    <header class="hero-panel">
+      <div>
+        <p class="eyebrow">SmartSeafood Backend</p>
+        <h1>Dashboard quản trị API</h1>
+        <p>Giao diện backend đẹp và trực quan dành cho đội phát triển. Truy cập nhanh tài liệu API, kiểm tra trạng thái database và các endpoint chính.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/docs">Mở API Docs</a>
+          <a class="button secondary" href="/weatherforecast">Test Weather API</a>
+        </div>
+      </div>
+      <div class="status-card">
+        <h2>Trạng thái hệ thống</h2>
+        <div class="health-row">
+          <span class="status-label">API</span>
+          <span class="status-badge success">Đang hoạt động</span>
+        </div>
+        <div class="health-row">
+          <span class="status-label">Database</span>
+          <span id="dbStatus" class="status-badge pending">Đang kiểm tra...</span>
+        </div>
+        <div class="health-row">
+          <span class="status-label">Thời gian</span>
+          <span id="serverTime">--</span>
+        </div>
+        <p class="note">Health check được cập nhật mỗi lần tải trang.</p>
+      </div>
+    </header>
+
+    <main class="grid-panel">
+      <section class="card card-glow">
+        <h2>Endpoints chính</h2>
+        <ul>
+          <li><a href="/docs">/docs</a> — Swagger UI</li>
+          <li><a href="/health">/health</a> — Health check</li>
+          <li><a href="/weatherforecast">/weatherforecast</a> — Demo response</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Hướng dẫn nhanh</h2>
+        <p>Backend hiện tại phục vụ:</p>
+        <ul>
+          <li>Trang dashboard tĩnh tại <code>/</code></li>
+          <li>Tài liệu API đẹp tại <code>/docs</code></li>
+          <li>Health check tại <code>/health</code></li>
+        </ul>
+      </section>
+
+      <section class="card card-highlight">
+        <h2>Tối ưu tiếp theo</h2>
+        <p>Muốn đẹp hơn nữa, bạn có thể thêm:</p>
+        <ul>
+          <li>Admin UI React riêng cho quản lý menu</li>
+          <li>Đăng nhập / phân quyền</li>
+          <li>Biểu đồ báo cáo doanh thu, tồn kho</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

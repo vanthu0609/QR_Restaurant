@@ -1,0 +1,15 @@
+D:\TTTN\Backend\SmartSeafood.BAL\bin\Debug\net9.0\SmartSeafood.BAL.deps.json
+D:\TTTN\Backend\SmartSeafood.BAL\bin\Debug\net9.0\SmartSeafood.BAL.dll
+D:\TTTN\Backend\SmartSeafood.BAL\bin\Debug\net9.0\SmartSeafood.BAL.pdb
+D:\TTTN\Backend\SmartSeafood.BAL\bin\Debug\net9.0\SmartSeafood.DAL.dll
+D:\TTTN\Backend\SmartSeafood.BAL\bin\Debug\net9.0\SmartSeafood.DAL.pdb
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.csproj.AssemblyReference.cache
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.AssemblyInfoInputs.cache
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.AssemblyInfo.cs
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.csproj.CoreCompileInputs.cache
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSea.FDEAFCDE.Up2Date
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.dll
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\refint\SmartSeafood.BAL.dll
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\SmartSeafood.BAL.pdb
+D:\TTTN\Backend\SmartSeafood.BAL\obj\Debug\net9.0\ref\SmartSeafood.BAL.dll
